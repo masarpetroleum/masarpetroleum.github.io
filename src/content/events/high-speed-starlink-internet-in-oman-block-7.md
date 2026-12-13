@@ -1,11 +1,14 @@
 ---
-title: "High-Speed Starlink Internet in Oman Block 7"
-legacyId: 26
-order: 1
-image: "/images/thumbs/content-26.jpg"
-excerpt: "We are pleased to announce that Oman Block 7 is now equipped with Starlink satellite internet technology. This significant upgrade provides our field teams with reliable high-speed internet access, enabling smoother communication, real-time data transfer, and…"
-tags: ["Digitalization", "History", "Block 7"]
+title: High-Speed Starlink Internet in Oman Block 7
+image: /images/thumbs/content-26.jpg
+excerpt: We are pleased to announce that Oman Block 7 is now equipped with Starlink satellite internet technology. This significant upgrade provides our field teams with reliable high-speed internet access, enabling smoother communication, real-time data transfer, and…
 featured: 3
+order: 3
+tags:
+  - Digitalization
+  - History
+  - Block 7
+legacyId: 26
 ---
 
 <p>We are pleased to announce that Oman Block 7 is now equipped with Starlink satellite internet technology. This significant upgrade provides our field teams with reliable high-speed internet access, enabling smoother communication, real-time data transfer, and remote operational support.</p>
