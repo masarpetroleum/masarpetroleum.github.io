@@ -1,12 +1,15 @@
 ---
-title: "Masar Petroleum Makes Major Hasirah Ridge Discovery"
-subtitle: "Up to 380 Million Barrels of Prospective Resources Identified in Block 7"
+title: Masar Petroleum Makes Major Hasirah Ridge Discovery
+subtitle: Up to 380 Million Barrels of Prospective Resources Identified in Block 7
+image: /images/thumbs/content-29.jpg
+excerpt: Masar Petroleum SAOC, a leading Omani oil and gas exploration and production company, today announced a landmark discovery in the Hasirah Ridge in Block 7, Sultanate of Oman, marking a defining milestone in the company’s growth trajectory. Masar Petroleum…
+featured: 3
+order: 3
+tags:
+  - History
+  - Block 7
+  - Masar Petroleum
 legacyId: 29
-order: 0
-image: "/images/thumbs/content-29.jpg"
-excerpt: "Masar Petroleum SAOC, a leading Omani oil and gas exploration and production company, today announced a landmark discovery in the Hasirah Ridge in Block 7, Sultanate of Oman, marking a defining milestone in the company’s growth trajectory. Masar Petroleum…"
-tags: ["History", "Block 7", "Masar Petroleum"]
-featured: 2
 ---
 
 <p style="text-align: center;"><img src="/images/files/Masar-discovery.jpg" width="800" alt="Masar discovery"></p>
