@@ -2,7 +2,8 @@
 title: Masar Petroleum Celebrates One Year of LTI-Free Operations in 2026
 image: /images/Masar Petroleum Celebrates Zero Harm.webp
 excerpt: Masar Petroleum and its contractors celebrate one year without a Lost Time Injury (LTI), reflecting their collective commitment to safety excellence, teamwork, and the continuous pursuit of Zero Harm.
-order: 0
+featured: 1
+order: 1
 tags:
   - hse
   - safety
