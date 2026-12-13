@@ -1,11 +1,11 @@
 ---
-title: "Seismic in Exploration and the Oil Industry"
-subtitle: "Artificial sound waves"
-legacyId: 31
+title: Seismic in Exploration and the Oil Industry
+subtitle: Artificial sound waves
+image: /images/thumbs/content-31.jpg
+excerpt: Seismic technology plays a central role in modern oil and gas exploration by helping geoscientists understand what lies beneath the earth’s surface before drilling begins. It is one of the most important tools used to reduce uncertainty, improve reservoir…
+featured: 2
 order: 0
-image: "/images/thumbs/content-31.jpg"
-excerpt: "Seismic technology plays a central role in modern oil and gas exploration by helping geoscientists understand what lies beneath the earth’s surface before drilling begins. It is one of the most important tools used to reduce uncertainty, improve reservoir…"
-featured: 1
+legacyId: 31
 ---
 
 <p><img src="/images/files/Seismic.jpg" width="100%" alt="Seismic"></p>
